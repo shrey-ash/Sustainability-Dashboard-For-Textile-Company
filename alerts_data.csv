@@ -1,0 +1,101 @@
+id,timestamp,type,severity,unit,department,shift,description,status,assigned_to,created_by,resolution_notes,priority_score
+ALERT_0001,2025-07-17 21:16:50,Equipment Maintenance Required,High,Unit A,Weaving,Evening Shift,Alert detected in Spinning department - efficiency drop alert,Open,Alex Wilson,System,,1
+ALERT_0002,2024-09-08 20:28:50,Emissions Spike,Critical,Unit C,Weaving,Evening Shift,Alert detected in Quality Control department - temperature control alert,In Progress,Sarah Davis,System,,1
+ALERT_0003,2024-11-14 16:42:50,Quality Issue Detected,Medium,Unit A,Weaving,Night Shift,Alert detected in Spinning department - water usage anomaly,Acknowledged,John Smith,System,,6
+ALERT_0004,2025-06-30 03:06:50,High Energy Consumption,Low,Unit C,Spinning,Night Shift,Alert detected in Spinning department - efficiency drop alert,Resolved,Maria Garcia,System,,10
+ALERT_0005,2024-12-01 16:19:50,High Energy Consumption,High,Unit B,Spinning,Day Shift,Alert detected in Spinning department - temperature control alert,Resolved,Sarah Davis,System,,3
+ALERT_0006,2025-03-02 05:28:50,Equipment Maintenance Required,Critical,Unit C,Weaving,Evening Shift,Alert detected in Weaving department - waste threshold exceeded,Acknowledged,Sarah Davis,System,,9
+ALERT_0007,2024-12-15 15:35:50,High Energy Consumption,High,Unit A,Dyeing,Night Shift,Alert detected in Dyeing department - water usage anomaly,In Progress,Alex Wilson,System,,4
+ALERT_0008,2025-07-26 09:40:50,Chemical Usage Alert,High,Unit B,Weaving,Day Shift,Alert detected in Quality Control department - efficiency drop alert,Resolved,Maria Garcia,System,,10
+ALERT_0009,2025-03-17 05:29:50,Waste Threshold Exceeded,Low,Unit A,Spinning,Day Shift,Alert detected in Weaving department - waste threshold exceeded,Acknowledged,Alex Wilson,System,Pending investigation,7
+ALERT_0010,2025-03-08 13:44:50,Efficiency Drop Alert,Medium,Unit C,Spinning,Evening Shift,Alert detected in Spinning department - efficiency drop alert,Resolved,Maria Garcia,System,,2
+ALERT_0011,2025-01-22 07:25:50,Chemical Usage Alert,Critical,Unit C,Dyeing,Evening Shift,Alert detected in Weaving department - efficiency drop alert,Open,Maria Garcia,System,,9
+ALERT_0012,2025-07-02 00:24:50,Quality Issue Detected,High,Unit C,Quality Control,Day Shift,Alert detected in Quality Control department - quality issue detected,Acknowledged,John Smith,System,Pending investigation,6
+ALERT_0013,2025-01-29 01:18:50,Emissions Spike,Critical,Unit A,Finishing,Day Shift,Alert detected in Quality Control department - waste threshold exceeded,In Progress,Maria Garcia,System,,9
+ALERT_0014,2024-11-17 02:48:50,Temperature Control Alert,High,Unit C,Weaving,Evening Shift,Alert detected in Dyeing department - temperature control alert,Resolved,Sarah Davis,System,,2
+ALERT_0015,2024-12-29 01:19:50,Quality Issue Detected,Critical,Unit C,Quality Control,Day Shift,Alert detected in Quality Control department - emissions spike,Open,John Smith,System,Pending investigation,4
+ALERT_0016,2024-09-27 20:10:50,Quality Issue Detected,Critical,Unit C,Weaving,Night Shift,Alert detected in Finishing department - emissions spike,In Progress,Maria Garcia,System,,4
+ALERT_0017,2025-04-24 07:27:50,Water Usage Anomaly,Critical,Unit C,Finishing,Night Shift,Alert detected in Finishing department - temperature control alert,Acknowledged,Maria Garcia,System,Pending investigation,2
+ALERT_0018,2024-09-25 07:01:50,Quality Issue Detected,Critical,Unit A,Weaving,Day Shift,Alert detected in Quality Control department - chemical usage alert,In Progress,Sarah Davis,System,Pending investigation,5
+ALERT_0019,2025-04-18 02:10:50,Water Usage Anomaly,Low,Unit C,Spinning,Day Shift,Alert detected in Quality Control department - high energy consumption,Open,Emma Johnson,System,Pending investigation,7
+ALERT_0020,2025-04-30 09:28:50,Temperature Control Alert,Critical,Unit A,Finishing,Day Shift,Alert detected in Finishing department - equipment maintenance required,Acknowledged,Michael Brown,System,,9
+ALERT_0021,2025-07-29 16:46:50,Waste Threshold Exceeded,High,Unit B,Weaving,Day Shift,Alert detected in Quality Control department - efficiency drop alert,Open,Maria Garcia,System,,1
+ALERT_0022,2024-09-19 12:45:50,Efficiency Drop Alert,High,Unit A,Quality Control,Day Shift,Alert detected in Weaving department - water usage anomaly,Open,Maria Garcia,System,Pending investigation,7
+ALERT_0023,2024-10-25 12:30:50,High Energy Consumption,Critical,Unit B,Quality Control,Evening Shift,Alert detected in Quality Control department - quality issue detected,Resolved,Emma Johnson,System,,4
+ALERT_0024,2025-01-07 06:23:50,Equipment Maintenance Required,Low,Unit B,Spinning,Day Shift,Alert detected in Finishing department - water usage anomaly,Open,Alex Wilson,System,Pending investigation,9
+ALERT_0025,2025-01-06 23:14:50,Quality Issue Detected,Critical,Unit A,Dyeing,Night Shift,Alert detected in Weaving department - chemical usage alert,Resolved,Alex Wilson,System,Pending investigation,9
+ALERT_0026,2025-01-25 15:21:50,Waste Threshold Exceeded,Medium,Unit A,Spinning,Evening Shift,Alert detected in Quality Control department - waste threshold exceeded,Resolved,Michael Brown,System,Pending investigation,6
+ALERT_0027,2024-12-07 15:55:50,Equipment Maintenance Required,Low,Unit B,Spinning,Day Shift,Alert detected in Finishing department - equipment maintenance required,Open,John Smith,System,,3
+ALERT_0028,2025-07-17 02:25:50,Chemical Usage Alert,Low,Unit C,Spinning,Day Shift,Alert detected in Spinning department - waste threshold exceeded,Open,Michael Brown,System,Pending investigation,7
+ALERT_0029,2024-10-28 19:34:50,Quality Issue Detected,Critical,Unit B,Weaving,Evening Shift,Alert detected in Weaving department - water usage anomaly,Resolved,Alex Wilson,System,,10
+ALERT_0030,2024-11-12 02:10:50,Waste Threshold Exceeded,High,Unit B,Spinning,Day Shift,Alert detected in Dyeing department - temperature control alert,In Progress,Michael Brown,System,Pending investigation,2
+ALERT_0031,2025-03-07 20:09:50,Chemical Usage Alert,High,Unit A,Finishing,Night Shift,Alert detected in Dyeing department - emissions spike,In Progress,John Smith,System,Pending investigation,7
+ALERT_0032,2025-02-09 03:10:50,Water Usage Anomaly,Medium,Unit B,Quality Control,Night Shift,Alert detected in Quality Control department - quality issue detected,Open,John Smith,System,,3
+ALERT_0033,2025-06-18 02:17:50,Water Usage Anomaly,Low,Unit B,Dyeing,Night Shift,Alert detected in Quality Control department - efficiency drop alert,Open,Sarah Davis,System,Pending investigation,5
+ALERT_0034,2024-09-16 16:42:50,High Energy Consumption,High,Unit B,Finishing,Day Shift,Alert detected in Dyeing department - quality issue detected,Open,Maria Garcia,System,,9
+ALERT_0035,2025-01-30 15:41:50,Quality Issue Detected,Low,Unit C,Dyeing,Evening Shift,Alert detected in Weaving department - emissions spike,Acknowledged,Maria Garcia,System,,3
+ALERT_0036,2025-07-06 12:34:50,Temperature Control Alert,Critical,Unit B,Dyeing,Day Shift,Alert detected in Finishing department - quality issue detected,Acknowledged,Sarah Davis,System,,4
+ALERT_0037,2025-05-13 10:05:50,Waste Threshold Exceeded,Critical,Unit B,Quality Control,Evening Shift,Alert detected in Quality Control department - quality issue detected,Open,Emma Johnson,System,,4
+ALERT_0038,2024-12-03 22:16:50,High Energy Consumption,High,Unit B,Quality Control,Day Shift,Alert detected in Finishing department - temperature control alert,In Progress,Maria Garcia,System,,8
+ALERT_0039,2025-03-17 01:24:50,High Energy Consumption,Critical,Unit B,Weaving,Day Shift,Alert detected in Quality Control department - chemical usage alert,Open,Alex Wilson,System,Pending investigation,2
+ALERT_0040,2025-04-14 23:06:50,Chemical Usage Alert,Medium,Unit B,Quality Control,Evening Shift,Alert detected in Quality Control department - temperature control alert,Acknowledged,Emma Johnson,System,,8
+ALERT_0041,2025-01-04 02:08:50,Equipment Maintenance Required,Low,Unit C,Weaving,Night Shift,Alert detected in Finishing department - water usage anomaly,Resolved,Emma Johnson,System,,6
+ALERT_0042,2025-02-04 11:20:50,Waste Threshold Exceeded,High,Unit A,Finishing,Evening Shift,Alert detected in Weaving department - emissions spike,Open,Sarah Davis,System,,6
+ALERT_0043,2025-05-29 08:41:50,High Energy Consumption,High,Unit B,Finishing,Evening Shift,Alert detected in Spinning department - temperature control alert,Acknowledged,John Smith,System,,5
+ALERT_0044,2025-03-12 07:49:50,Efficiency Drop Alert,High,Unit B,Weaving,Night Shift,Alert detected in Finishing department - chemical usage alert,Open,Sarah Davis,System,,7
+ALERT_0045,2024-11-17 09:13:50,Waste Threshold Exceeded,Critical,Unit B,Quality Control,Evening Shift,Alert detected in Spinning department - water usage anomaly,Acknowledged,Emma Johnson,System,,3
+ALERT_0046,2024-09-19 02:39:50,Quality Issue Detected,High,Unit B,Dyeing,Night Shift,Alert detected in Finishing department - equipment maintenance required,Acknowledged,Michael Brown,System,Pending investigation,8
+ALERT_0047,2024-09-03 17:49:50,High Energy Consumption,Medium,Unit A,Spinning,Evening Shift,Alert detected in Spinning department - high energy consumption,In Progress,Emma Johnson,System,Pending investigation,10
+ALERT_0048,2024-11-11 01:23:50,Chemical Usage Alert,Critical,Unit C,Weaving,Night Shift,Alert detected in Dyeing department - quality issue detected,In Progress,Alex Wilson,System,Pending investigation,3
+ALERT_0049,2025-01-30 21:52:50,High Energy Consumption,Medium,Unit C,Finishing,Night Shift,Alert detected in Weaving department - water usage anomaly,In Progress,John Smith,System,,10
+ALERT_0050,2024-10-25 13:05:50,High Energy Consumption,Medium,Unit C,Finishing,Evening Shift,Alert detected in Dyeing department - water usage anomaly,Resolved,John Smith,System,,8
+ALERT_0051,2024-10-18 07:38:50,Chemical Usage Alert,High,Unit B,Weaving,Evening Shift,Alert detected in Quality Control department - equipment maintenance required,Acknowledged,Sarah Davis,System,,10
+ALERT_0052,2025-01-09 05:09:50,Emissions Spike,Critical,Unit B,Finishing,Day Shift,Alert detected in Finishing department - temperature control alert,Resolved,John Smith,System,,6
+ALERT_0053,2024-11-26 09:28:50,Quality Issue Detected,Medium,Unit B,Dyeing,Evening Shift,Alert detected in Dyeing department - efficiency drop alert,Open,Alex Wilson,System,Pending investigation,2
+ALERT_0054,2024-12-26 17:41:50,Chemical Usage Alert,High,Unit C,Finishing,Evening Shift,Alert detected in Finishing department - chemical usage alert,Open,John Smith,System,,4
+ALERT_0055,2025-03-20 16:30:50,Equipment Maintenance Required,Medium,Unit B,Quality Control,Evening Shift,Alert detected in Dyeing department - temperature control alert,Resolved,Michael Brown,System,,5
+ALERT_0056,2025-01-28 02:29:50,Water Usage Anomaly,High,Unit B,Spinning,Evening Shift,Alert detected in Quality Control department - waste threshold exceeded,In Progress,Emma Johnson,System,,5
+ALERT_0057,2025-06-22 10:53:50,Equipment Maintenance Required,Critical,Unit A,Dyeing,Day Shift,Alert detected in Dyeing department - waste threshold exceeded,Resolved,John Smith,System,Pending investigation,5
+ALERT_0058,2024-09-16 19:50:50,Equipment Maintenance Required,High,Unit C,Finishing,Day Shift,Alert detected in Spinning department - equipment maintenance required,Acknowledged,Sarah Davis,System,,6
+ALERT_0059,2024-11-26 19:31:50,Chemical Usage Alert,Critical,Unit A,Finishing,Night Shift,Alert detected in Spinning department - high energy consumption,In Progress,Emma Johnson,System,,2
+ALERT_0060,2024-12-29 21:50:50,Temperature Control Alert,High,Unit C,Finishing,Night Shift,Alert detected in Finishing department - equipment maintenance required,Acknowledged,Michael Brown,System,Pending investigation,10
+ALERT_0061,2024-10-14 00:55:50,Emissions Spike,Medium,Unit C,Spinning,Day Shift,Alert detected in Weaving department - waste threshold exceeded,Open,Emma Johnson,System,Pending investigation,7
+ALERT_0062,2025-04-12 16:53:50,Chemical Usage Alert,Medium,Unit A,Weaving,Night Shift,Alert detected in Dyeing department - chemical usage alert,Open,Maria Garcia,System,Pending investigation,5
+ALERT_0063,2025-07-11 12:57:50,Emissions Spike,Low,Unit A,Quality Control,Day Shift,Alert detected in Weaving department - equipment maintenance required,In Progress,John Smith,System,Pending investigation,3
+ALERT_0064,2025-01-29 14:02:50,Equipment Maintenance Required,Low,Unit A,Finishing,Evening Shift,Alert detected in Dyeing department - temperature control alert,Resolved,Alex Wilson,System,,8
+ALERT_0065,2024-10-05 13:17:50,Temperature Control Alert,Medium,Unit C,Dyeing,Day Shift,Alert detected in Spinning department - emissions spike,Open,Maria Garcia,System,,10
+ALERT_0066,2024-09-13 23:45:50,Efficiency Drop Alert,Low,Unit B,Weaving,Evening Shift,Alert detected in Finishing department - chemical usage alert,Open,Sarah Davis,System,,7
+ALERT_0067,2025-02-11 04:57:50,Water Usage Anomaly,High,Unit B,Finishing,Evening Shift,Alert detected in Finishing department - equipment maintenance required,Acknowledged,Alex Wilson,System,Pending investigation,8
+ALERT_0068,2024-10-09 04:31:50,Quality Issue Detected,Critical,Unit B,Quality Control,Day Shift,Alert detected in Quality Control department - chemical usage alert,Acknowledged,John Smith,System,Pending investigation,9
+ALERT_0069,2025-02-26 14:03:50,Chemical Usage Alert,Low,Unit A,Weaving,Night Shift,Alert detected in Quality Control department - waste threshold exceeded,Resolved,Sarah Davis,System,,2
+ALERT_0070,2024-09-08 14:53:50,Emissions Spike,High,Unit B,Quality Control,Day Shift,Alert detected in Quality Control department - temperature control alert,Open,Emma Johnson,System,Pending investigation,8
+ALERT_0071,2024-10-24 15:08:50,Waste Threshold Exceeded,Low,Unit C,Dyeing,Evening Shift,Alert detected in Dyeing department - temperature control alert,Acknowledged,Sarah Davis,System,Pending investigation,8
+ALERT_0072,2025-06-02 22:39:50,Emissions Spike,High,Unit A,Dyeing,Night Shift,Alert detected in Dyeing department - efficiency drop alert,Resolved,John Smith,System,,5
+ALERT_0073,2025-06-21 12:57:50,Chemical Usage Alert,High,Unit B,Quality Control,Night Shift,Alert detected in Dyeing department - quality issue detected,Acknowledged,Sarah Davis,System,,4
+ALERT_0074,2025-08-17 01:51:50,Temperature Control Alert,High,Unit B,Spinning,Night Shift,Alert detected in Finishing department - temperature control alert,Acknowledged,Maria Garcia,System,Pending investigation,8
+ALERT_0075,2024-09-11 22:47:50,Quality Issue Detected,Critical,Unit B,Spinning,Evening Shift,Alert detected in Finishing department - high energy consumption,In Progress,Sarah Davis,System,Pending investigation,2
+ALERT_0076,2025-04-22 02:36:50,Temperature Control Alert,Critical,Unit B,Quality Control,Night Shift,Alert detected in Dyeing department - chemical usage alert,Open,Alex Wilson,System,Pending investigation,4
+ALERT_0077,2025-07-14 16:13:50,Equipment Maintenance Required,High,Unit C,Spinning,Night Shift,Alert detected in Spinning department - water usage anomaly,Acknowledged,Emma Johnson,System,,1
+ALERT_0078,2024-09-17 05:05:50,High Energy Consumption,Medium,Unit B,Dyeing,Night Shift,Alert detected in Weaving department - emissions spike,Acknowledged,Alex Wilson,System,Pending investigation,3
+ALERT_0079,2024-11-21 20:54:50,Temperature Control Alert,High,Unit B,Quality Control,Day Shift,Alert detected in Weaving department - chemical usage alert,Resolved,Sarah Davis,System,,1
+ALERT_0080,2025-04-20 03:58:50,Efficiency Drop Alert,High,Unit A,Finishing,Night Shift,Alert detected in Quality Control department - equipment maintenance required,Acknowledged,Maria Garcia,System,,8
+ALERT_0081,2025-01-26 00:39:50,Chemical Usage Alert,Critical,Unit A,Finishing,Evening Shift,Alert detected in Dyeing department - equipment maintenance required,Resolved,John Smith,System,,5
+ALERT_0082,2024-08-29 13:10:50,High Energy Consumption,Low,Unit B,Weaving,Evening Shift,Alert detected in Dyeing department - emissions spike,In Progress,Alex Wilson,System,,3
+ALERT_0083,2025-07-11 22:12:50,High Energy Consumption,Medium,Unit B,Spinning,Evening Shift,Alert detected in Dyeing department - waste threshold exceeded,Open,Michael Brown,System,,7
+ALERT_0084,2024-11-22 00:23:50,Efficiency Drop Alert,Medium,Unit C,Quality Control,Night Shift,Alert detected in Weaving department - equipment maintenance required,Acknowledged,Michael Brown,System,,2
+ALERT_0085,2025-04-20 20:24:50,Emissions Spike,Low,Unit C,Dyeing,Day Shift,Alert detected in Finishing department - high energy consumption,Resolved,Alex Wilson,System,Pending investigation,8
+ALERT_0086,2025-03-01 16:02:50,Equipment Maintenance Required,Low,Unit C,Dyeing,Day Shift,Alert detected in Weaving department - chemical usage alert,Open,Alex Wilson,System,,10
+ALERT_0087,2024-12-16 14:19:50,Chemical Usage Alert,Medium,Unit C,Finishing,Day Shift,Alert detected in Weaving department - high energy consumption,Open,Michael Brown,System,,2
+ALERT_0088,2024-10-13 02:11:50,Efficiency Drop Alert,High,Unit B,Finishing,Night Shift,Alert detected in Quality Control department - temperature control alert,In Progress,Sarah Davis,System,Pending investigation,8
+ALERT_0089,2025-07-06 07:32:50,High Energy Consumption,Medium,Unit A,Finishing,Night Shift,Alert detected in Weaving department - quality issue detected,Open,Maria Garcia,System,,9
+ALERT_0090,2025-07-21 05:18:50,Temperature Control Alert,Medium,Unit A,Spinning,Night Shift,Alert detected in Spinning department - emissions spike,Open,John Smith,System,,4
+ALERT_0091,2024-10-28 12:28:50,Water Usage Anomaly,High,Unit C,Weaving,Day Shift,Alert detected in Dyeing department - waste threshold exceeded,Open,Michael Brown,System,Pending investigation,3
+ALERT_0092,2025-05-28 03:06:50,Waste Threshold Exceeded,Critical,Unit C,Spinning,Day Shift,Alert detected in Spinning department - quality issue detected,In Progress,Alex Wilson,System,,1
+ALERT_0093,2024-11-22 02:18:50,Waste Threshold Exceeded,Low,Unit C,Spinning,Evening Shift,Alert detected in Spinning department - chemical usage alert,Acknowledged,Michael Brown,System,Pending investigation,8
+ALERT_0094,2025-05-09 01:54:50,High Energy Consumption,Medium,Unit B,Spinning,Day Shift,Alert detected in Finishing department - temperature control alert,Acknowledged,Maria Garcia,System,Pending investigation,8
+ALERT_0095,2025-08-24 08:19:50,Water Usage Anomaly,Medium,Unit C,Weaving,Day Shift,Alert detected in Weaving department - equipment maintenance required,Resolved,Sarah Davis,System,,8
+ALERT_0096,2025-05-10 13:42:50,Water Usage Anomaly,Critical,Unit C,Quality Control,Evening Shift,Alert detected in Weaving department - temperature control alert,Acknowledged,Emma Johnson,System,,6
+ALERT_0097,2025-04-14 06:41:50,Water Usage Anomaly,Medium,Unit B,Dyeing,Evening Shift,Alert detected in Dyeing department - quality issue detected,In Progress,Maria Garcia,System,,2
+ALERT_0098,2024-10-09 20:20:50,Temperature Control Alert,Critical,Unit C,Dyeing,Day Shift,Alert detected in Quality Control department - high energy consumption,Resolved,Maria Garcia,System,Pending investigation,7
+ALERT_0099,2025-02-22 16:03:50,Temperature Control Alert,Critical,Unit B,Quality Control,Night Shift,Alert detected in Dyeing department - water usage anomaly,In Progress,Emma Johnson,System,,4
+ALERT_0100,2024-10-19 06:09:50,Efficiency Drop Alert,Medium,Unit A,Dyeing,Evening Shift,Alert detected in Weaving department - temperature control alert,Open,Alex Wilson,System,,1

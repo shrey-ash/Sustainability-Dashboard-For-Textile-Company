@@ -1,0 +1,27 @@
+# Sustainability Dashboard Requirements
+
+## Web Technologies
+- HTML5
+- CSS3 (with CSS Grid and Flexbox)
+- JavaScript ES6+
+- Chart.js (CDN)
+
+## Browser Requirements
+- Modern browser with JavaScript enabled
+- HTML5 and CSS3 support
+- Canvas API support for charts
+
+## Server Requirements (Optional)
+- Any web server (Apache, Nginx, IIS)
+- HTTPS recommended for production
+- No backend database required (uses CSV/JSON files)
+
+## Development Tools (Optional)
+- Code editor (VS Code, Sublime Text, etc.)
+- Local web server for development
+- Browser developer tools for debugging
+
+## Data Sources
+- CSV files for historical data
+- JSON files for configuration
+- Real-time data integration (future enhancement)

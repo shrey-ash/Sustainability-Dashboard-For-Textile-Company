@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainability Dashboard - Textile Manufacturing</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Main Dashboard View -->
+    <div id="main-dashboard" class="dashboard-container">
+        <!-- Header Section -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <div class="company-logo">
+                    <div class="logo-placeholder">🏭</div>
+                    <h1>Sustainability Dashboard</h1>
+                </div>
+            </div>
+            <div class="header-center">
+                <div class="datetime-display">
+                    <div id="current-date"></div>
+                    <div id="current-time"></div>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="user-profile">
+                    <div class="user-avatar">👤</div>
+                    <div class="user-info">
+                        <span class="user-name">Sarah Johnson</span>
+                        <span class="user-title">Head of Sustainability</span>
+                    </div>
+                </div>
+                <button id="refresh-btn" class="btn btn--outline btn--sm">
+                    <span>🔄</span> Refresh
+                </button>
+            </div>
+        </header>
+
+        <!-- Filters Section -->
+        <section class="filters-section">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label class="form-label">Time Period</label>
+                    <select id="time-filter" class="form-control">
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                        <option value="year">This Year</option>
+                        <option value="custom">Custom Range</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="form-label">Unit</label>
+                    <select id="unit-filter" class="form-control">
+                        <option value="all">All Units</option>
+                        <option value="unit-a">Unit A</option>
+                        <option value="unit-b">Unit B</option>
+                        <option value="unit-c">Unit C</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="form-label">Department</label>
+                    <select id="department-filter" class="form-control">
+                        <option value="all">All Departments</option>
+                        <option value="spinning">Spinning</option>
+                        <option value="weaving">Weaving</option>
+                        <option value="dyeing">Dyeing</option>
+                        <option value="finishing">Finishing</option>
+                        <option value="quality-control">Quality Control</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="form-label">Shift</label>
+                    <select id="shift-filter" class="form-control">
+                        <option value="all">All Shifts</option>
+                        <option value="day">Day Shift</option>
+                        <option value="night">Night Shift</option>
+                        <option value="evening">Evening Shift</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <button id="apply-filters" class="btn btn--primary">Apply Filters</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- KPI Tiles Section -->
+            <section class="kpi-section">
+                <div class="kpi-tiles">
+                    <!-- Energy Tile -->
+                    <div class="kpi-tile" id="energy-tile" data-metric="energy">
+                        <div class="tile-header">
+                            <div class="tile-icon">⚡</div>
+                            <h3 class="tile-title">Energy</h3>
+                            <div class="status-indicator status-good"></div>
+                        </div>
+                        <div class="tile-content">
+                            <div class="metric-value">
+                                <span class="value" id="energy-value">93,911</span>
+                                <span class="unit">kWh</span>
+                            </div>
+                            <div class="metric-status">
+                                <span class="trend-arrow">↓</span>
+                                <span class="status-text">Within target range</span>
+                            </div>
+                            <div class="mini-chart">
+                                <canvas id="energy-mini-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Water Tile -->
+                    <div class="kpi-tile" id="water-tile" data-metric="water">
+                        <div class="tile-header">
+                            <div class="tile-icon">💧</div>
+                            <h3 class="tile-title">Water</h3>
+                            <div class="status-indicator status-warning"></div>
+                        </div>
+                        <div class="tile-content">
+                            <div class="metric-value">
+                                <span class="value" id="water-value">260,852</span>
+                                <span class="unit">L</span>
+                            </div>
+                            <div class="metric-status">
+                                <span class="trend-arrow">↑</span>
+                                <span class="status-text">Above average usage</span>
+                            </div>
+                            <div class="mini-chart">
+                                <canvas id="water-mini-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Waste Tile -->
+                    <div class="kpi-tile" id="waste-tile" data-metric="waste">
+                        <div class="tile-header">
+                            <div class="tile-icon">🗑️</div>
+                            <h3 class="tile-title">Waste</h3>
+                            <div class="status-indicator status-good"></div>
+                        </div>
+                        <div class="tile-content">
+                            <div class="metric-value">
+                                <span class="value" id="waste-value">6,357</span>
+                                <span class="unit">kg</span>
+                            </div>
+                            <div class="metric-status">
+                                <span class="trend-arrow">→</span>
+                                <span class="status-text">Stable generation</span>
+                            </div>
+                            <div class="mini-chart">
+                                <canvas id="waste-mini-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Emissions Tile -->
+                    <div class="kpi-tile" id="emissions-tile" data-metric="emissions">
+                        <div class="tile-header">
+                            <div class="tile-icon">🌫️</div>
+                            <h3 class="tile-title">Emissions</h3>
+                            <div class="status-indicator status-good"></div>
+                        </div>
+                        <div class="tile-content">
+                            <div class="metric-value">
+                                <span class="value" id="emissions-value">50,623</span>
+                                <span class="unit">kg CO₂</span>
+                            </div>
+                            <div class="metric-status">
+                                <span class="trend-arrow">↓</span>
+                                <span class="status-text">Decreasing trend</span>
+                            </div>
+                            <div class="mini-chart">
+                                <canvas id="emissions-mini-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Overall Performance Tile -->
+                    <div class="kpi-tile overall-tile" id="overall-tile" data-metric="overall">
+                        <div class="tile-header">
+                            <div class="tile-icon">📊</div>
+                            <h3 class="tile-title">Overall Performance</h3>
+                            <div class="status-indicator status-good"></div>
+                        </div>
+                        <div class="tile-content">
+                            <div class="metric-value">
+                                <span class="value" id="overall-score">91.2</span>
+                                <span class="unit">Score</span>
+                            </div>
+                            <div class="metric-status">
+                                <span class="status-text">Excellent performance</span>
+                            </div>
+                            <div class="radar-chart">
+                                <canvas id="overall-radar-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Alerts Panel -->
+        <aside class="alerts-panel" id="alerts-panel">
+            <div class="alerts-header">
+                <button id="alerts-toggle" class="alerts-toggle">
+                    <span class="bell-icon">🔔</span>
+                    <span class="alert-count" id="alert-count">3</span>
+                </button>
+            </div>
+            
+            <div class="alerts-content" id="alerts-content">
+                <div class="alerts-header-text">
+                    <h3>Recent Alerts</h3>
+                    <span class="alerts-summary">3 active alerts</span>
+                </div>
+                
+                <div class="alerts-list" id="alerts-list">
+                    <!-- Alerts will be populated by JavaScript -->
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Insights Modal -->
+    <div id="insights-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <nav class="breadcrumb">
+                    <a href="#" id="back-to-dashboard">Dashboard</a>
+                    <span class="breadcrumb-separator">></span>
+                    <span id="insights-breadcrumb">Insights</span>
+                </nav>
+                <button class="modal-close" id="close-insights">&times;</button>
+            </div>
+            
+            <div class="modal-body" id="insights-content">
+                <!-- Dynamic insights content will be loaded here -->
+            </div>
+            
+            <div class="modal-footer">
+                <button class="btn btn--outline" id="export-data">Export Data</button>
+                <button class="btn btn--primary" id="back-dashboard">Back to Dashboard</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <p>Loading data...</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

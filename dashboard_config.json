@@ -1,0 +1,90 @@
+{
+  "company_info": {
+    "name": "EcoTextile Manufacturing Ltd.",
+    "logo": "\ud83c\udfed",
+    "industry": "Textile Manufacturing",
+    "established": "1985",
+    "headquarters": "Mumbai, India"
+  },
+  "sustainability_goals": {
+    "energy": {
+      "current_year_target": 85000000,
+      "current_year_actual": 78500000,
+      "target_reduction_percent": 15,
+      "baseline_year": 2020,
+      "baseline_value": 100000000,
+      "unit": "kWh",
+      "target_date": "2025-12-31"
+    },
+    "water": {
+      "current_year_target": 45000000,
+      "current_year_actual": 47200000,
+      "target_reduction_percent": 25,
+      "baseline_year": 2020,
+      "baseline_value": 60000000,
+      "unit": "liters",
+      "target_date": "2025-12-31"
+    },
+    "waste": {
+      "current_year_target": 2800000,
+      "current_year_actual": 2950000,
+      "target_reduction_percent": 30,
+      "baseline_year": 2020,
+      "baseline_value": 4000000,
+      "unit": "kg",
+      "target_date": "2025-12-31"
+    },
+    "emissions": {
+      "current_year_target": 38000000,
+      "current_year_actual": 39500000,
+      "target_reduction_percent": 40,
+      "baseline_year": 2020,
+      "baseline_value": 63333333,
+      "unit": "kg CO2",
+      "target_date": "2025-12-31"
+    }
+  },
+  "thresholds": {
+    "energy": {
+      "good": 100000,
+      "warning": 120000,
+      "critical": 150000
+    },
+    "water": {
+      "good": 450000,
+      "warning": 500000,
+      "critical": 600000
+    },
+    "waste": {
+      "good": 7000,
+      "warning": 8500,
+      "critical": 10000
+    },
+    "emissions": {
+      "good": 95000,
+      "warning": 110000,
+      "critical": 130000
+    }
+  },
+  "organizational_structure": {
+    "departments": [
+      "Spinning",
+      "Weaving",
+      "Dyeing",
+      "Finishing",
+      "Quality Control"
+    ],
+    "units": [
+      "Unit A",
+      "Unit B",
+      "Unit C"
+    ],
+    "shifts": [
+      "Day Shift",
+      "Night Shift",
+      "Evening Shift"
+    ],
+    "total_employees": 2500,
+    "sustainability_team_size": 12
+  }
+}
